@@ -1,0 +1,26 @@
+{
+  "name": "trendflow",
+  "version": "0.1.0",
+  "private": true,
+  "description": "TrendFlow Lane 1: validate an OBS MKV and hand it to OpusClip (dry-run by default).",
+  "type": "module",
+  "bin": {
+    "trendflow": "./dist/cli.js"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test --test-timeout 180000 test/*.test.ts",
+    "ingest": "tsx src/cli.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.19.3",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  }
+}
